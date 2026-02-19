@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>SharpGLTF</RootNamespace>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <Description>
+      Contains code generation utilities used to parse glTF schemas and transpile them into c# code.
+    </Description>
+  </PropertyGroup>
+
+  <ItemGroup>    
+    <ProjectReference Include="..\..\src\SharpGLTF.CodeGen.Core\SharpGLTF.CodeGen.Core.csproj" />    
+    <ProjectReference Include="..\SharpGLTF.CodeGen.Extensions.AGI\SharpGLTF.CodeGen.Extensions.AGI.csproj" />    
+    <ProjectReference Include="..\SharpGLTF.CodeGen.Extensions.Cesium\SharpGLTF.CodeGen.Extensions.Cesium.csproj" />    
+    <ProjectReference Include="..\SharpGLTF.codeGen.Extensions.Khronos\SharpGLTF.codeGen.Extensions.Khronos.csproj" />    
+  </ItemGroup>
+</Project>
